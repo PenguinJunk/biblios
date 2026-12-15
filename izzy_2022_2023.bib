@@ -161,7 +161,7 @@ References https://dl.acm.org/doi/10.1145/3306618.3314289 WhittlestoneNAC2019 fo
   pages            = {112794},
   url              = {https://www.sciencedirect.com/science/article/pii/S0034425721005149},
   volume           = {269},
-  abstract         = {Urbanization is the second largest mega-trend right after climate change. Accurate measurements of urban morphological and demographic figures are at the core of many international endeavors to address issues of urbanization, such as the United Nations' call for “Sustainable Cities and Communities”. In many countries - particularly developing countries -, however, this database does not yet exist. Here, we demonstrate a novel deep learning and big data analytics approach to fuse freely available global radar and multi-spectral satellite data, acquired by the Sentinel-1 and Sentinel-2 satellites. Via this approach, we created the first-ever global and quality controlled urban local climate zones classification covering all cities across the globe with a population greater than 300,000 and made it available to the community (https://doi.org/10.14459/2021mp1633461). Statistical analysis of the data quantifies a global inequality problem: approximately 40\% of the area defined as compact or light/large low-rise accommodates about 60\% of the total population, whereas approximately 30\% of the area defined as sparsely built accommodates only about 10\% of the total population. Beyond, patterns of urban morphology were discovered from the global classification map, confirming a morphologic relationship to the geographical region and related cultural heritage. We expect the open access of our dataset to encourage research on the global change process of urbanization, as a multidisciplinary crowd of researchers will use this baseline for spatial perspective in their work. In addition, it can serve as a unique dataset for stakeholders such as the United Nations to improve their spatial assessments of urbanization.},
+  abstract         = {Urbanization is the second largest mega-trend right after climate change. Accurate measurements of urban morphological and demographic figures are at the core of many international endeavors to address issues of urbanization, such as the United Nations' call for ``Sustainable Cities and Communities''. In many countries - particularly developing countries -, however, this database does not yet exist. Here, we demonstrate a novel deep learning and big data analytics approach to fuse freely available global radar and multi-spectral satellite data, acquired by the Sentinel-1 and Sentinel-2 satellites. Via this approach, we created the first-ever global and quality controlled urban local climate zones classification covering all cities across the globe with a population greater than 300,000 and made it available to the community (https://doi.org/10.14459/2021mp1633461). Statistical analysis of the data quantifies a global inequality problem: approximately 40\% of the area defined as compact or light/large low-rise accommodates about 60\% of the total population, whereas approximately 30\% of the area defined as sparsely built accommodates only about 10\% of the total population. Beyond, patterns of urban morphology were discovered from the global classification map, confirming a morphologic relationship to the geographical region and related cultural heritage. We expect the open access of our dataset to encourage research on the global change process of urbanization, as a multidisciplinary crowd of researchers will use this baseline for spatial perspective in their work. In addition, it can serve as a unique dataset for stakeholders such as the United Nations to improve their spatial assessments of urbanization.},
   comment          = {Perform ``urban local climate zones classification'' (LCZ) on Sentinel-1 (SAR) and Sentinel-2 data using deep CNN.
 
 The So2Sat LCZ42 benchmark dataset has 17 classes describing largely the building character (compact high-rise, open mid-rise, lightweight low-raise (favela?), etc plus non urban - dense trees, bare rock/paved, etc) labelled manually - with rigorous QA - for 42 urban agglomerations and other areas.
@@ -221,7 +221,7 @@ https://arxiv.org/abs/2110.00476},
   number           = {16},
   url              = {https://www.mdpi.com/2072-4292/13/16/3197},
   volume           = {13},
-  abstract         = {The classification of land use and land cover (LULC) is a well-studied task within the domain of remote sensing and geographic information science. It traditionally relies on remotely sensed imagery and therefore models land cover classes with respect to their electromagnetic reflectances, aggregated in pixels. This paper introduces a methodology which enables the inclusion of geographical object semantics (from vector data) into the LULC classification procedure. As such, information on the types of geographic objects (e.g., Shop, Church, Peak, etc.) can improve LULC classification accuracy. In this paper, we demonstrate how semantics can be fused with imagery to classify LULC. Three experiments were performed to explore and highlight the impact and potential of semantics for this task. In each experiment CORINE LULC data was used as a ground truth and predicted using imagery from Sentinel-2 and semantics from LinkedGeoData using deep learning. Our results reveal that LULC can be classified from semantics only and that fusing semantics with imagery—Semantic Boosting—improved the classification with significantly higher LULC accuracies. The results show that some LULC classes are better predicted using only semantics, others with just imagery, and importantly much of the improvement was due to the ability to separate similar land use classes. A number of key considerations are discussed.},
+  abstract         = {The classification of land use and land cover (LULC) is a well-studied task within the domain of remote sensing and geographic information science. It traditionally relies on remotely sensed imagery and therefore models land cover classes with respect to their electromagnetic reflectances, aggregated in pixels. This paper introduces a methodology which enables the inclusion of geographical object semantics (from vector data) into the LULC classification procedure. As such, information on the types of geographic objects (e.g., Shop, Church, Peak, etc.) can improve LULC classification accuracy. In this paper, we demonstrate how semantics can be fused with imagery to classify LULC. Three experiments were performed to explore and highlight the impact and potential of semantics for this task. In each experiment CORINE LULC data was used as a ground truth and predicted using imagery from Sentinel-2 and semantics from LinkedGeoData using deep learning. Our results reveal that LULC can be classified from semantics only and that fusing semantics with imagery-Semantic Boosting-improved the classification with significantly higher LULC accuracies. The results show that some LULC classes are better predicted using only semantics, others with just imagery, and importantly much of the improvement was due to the ability to separate similar land use classes. A number of key considerations are discussed.},
   article-number   = {3197},
   comment          = {Trained deep network with (1) CORINE land cover (Level 2) data from 2018 for training and validating the models, (2) Sentinel-2 remotely sensed imagery, and (3) vector data obtained from LinkedGeoData, which contains geospatial semantics for its geo-objects - semantic information from OSM. and obtained better LULC classification than using semantics only or imagery only.},
   creationdate     = {2022-02-02T16:38:48},
@@ -631,7 +631,7 @@ The authors re-examined 4,800 experiments performed on diverse architectures: Vi
 For each model and fine-tuned task, the authors plotted pretrained accuracy on the horizontal axis and fine-tuned accuracy on the vertical axis. The resulting swaths of clustered dots generally rose nonlinearly until they reached a plateau. 
 The authors calculated a curve to match the best results in each task. Then they extended that line to extrapolate fine-tuned accuracy if pretrained accuracy were 100 percent.
 In their own experiments, they varied the size of the pretraining set (JFT), number of parameters in the model (Vision Transformer), and number of epochs in pretraining. Then they repeated the steps above. 
-Results: Higher pretrained accuracy generally yielded higher fine-tuned accuracy — but it reached a point of diminishing returns. In some cases, higher pretrained accuracy yielded worse fine-tuned accuracy. Moreover, pretrained models of equal accuracy didn't necessarily perform equally well on different fine-tuned tasks. The authors' own experiments matched the curves they derived from earlier work, leading them to conclude that dataset size, number of parameters in a model, and length of training don't significantly influence the relationship between pretrained and fine-tuned accuracy.
+Results: Higher pretrained accuracy generally yielded higher fine-tuned accuracy - but it reached a point of diminishing returns. In some cases, higher pretrained accuracy yielded worse fine-tuned accuracy. Moreover, pretrained models of equal accuracy didn't necessarily perform equally well on different fine-tuned tasks. The authors' own experiments matched the curves they derived from earlier work, leading them to conclude that dataset size, number of parameters in a model, and length of training don't significantly influence the relationship between pretrained and fine-tuned accuracy.
 
 Why it matters: More pretraining doesn't necessarily result in a better fine-tuned model.
 
@@ -1664,7 +1664,7 @@ Some ghost work platforms also use 'scaffolding' to support their workforce - br
 Liken Ghost Work to piecework of the 19th Century 
 ``It's also true that the long march toward automation has historically created new needs and different types of human labor to fill those needs. In this respect, the new, software-managed work world shares features of the factory jobs that assembled cars by placing workers on a production line where and when they were needed most. It also resembles the so-called piecework that women and children did on farms in the 19th century, assembling matchstick boxes for pennies a pop. And it overlaps in obvious ways with the outsourcing of medical transcription and call center work to the Global South that boomed with the expansion of the internet in the late 1990s.'' p8
 
-``As the Industrial Revolution got under way and machinery began to automate the production of certain goods, such as textiles, the availability of piecework exploded. Piecework (also called “industrial homework,” “putting-out work,” “cottage industry systems,” or “commission systems”) was the part of manufacturing or processing a product done by a person when a machine hit its limits. Piecework jobs were broken down into small, distributable tasks that could be carried out off-site, without stopping production or diverting resources away from the factory floor.7 Assembly lines depended on old divisions of labor. Women and children living at the margins of cities dominated the expendable piecework labor pools.8 In effect, industrial piecework was the first iteration of paid, on-demand ghost work.''},
+``As the Industrial Revolution got under way and machinery began to automate the production of certain goods, such as textiles, the availability of piecework exploded. Piecework (also called ``industrial homework,'' ``putting-out work,'' ``cottage industry systems,'' or ``commission systems'') was the part of manufacturing or processing a product done by a person when a machine hit its limits. Piecework jobs were broken down into small, distributable tasks that could be carried out off-site, without stopping production or diverting resources away from the factory floor.7 Assembly lines depended on old divisions of labor. Women and children living at the margins of cities dominated the expendable piecework labor pools.8 In effect, industrial piecework was the first iteration of paid, on-demand ghost work.''},
   creationdate     = {2022-05-10T14:36:21},
   keywords         = {Ethics, Labour, AI, labelling, economics, innovation, transformation, BigTech},
   modificationdate = {2023-10-21T21:32:46},
@@ -1744,7 +1744,7 @@ The components are discussed in the context of business code adoption theory''},
   address          = {Montevideo},
   comment          = {translation at https://docs.google.com/document/d/1Ee81bssn8CSdRRD2RhlYoNy10r0jhpk1niz8l59VpPo/edit?usp=sharing
 
-''Maps, since their conception, are instruments of linguistic imposition, and during this imposition the truth of some is more equal than the truth of others; the perspective of the experts generally being that which determines value. Feminist readings of space seek a wider perspective of a space predicated “man as generic citizen''. The challenge is to find those other views that make up the space, and what are the repercussions and impact they have when they are seen through feminist cartography. ``
+''Maps, since their conception, are instruments of linguistic imposition, and during this imposition the truth of some is more equal than the truth of others; the perspective of the experts generally being that which determines value. Feminist readings of space seek a wider perspective of a space predicated ``man as generic citizen''. The challenge is to find those other views that make up the space, and what are the repercussions and impact they have when they are seen through feminist cartography. ``
 
 On the impacts that these cartographic representations can have, Catherine D'Ignazio, Associate Professor of Urban Science and Planning in the Department of Urban Studies and Planning at MIT and author of the book Data Feminism, states in an interview for this study that:
 
@@ -1851,7 +1851,7 @@ Studied the Renewable Fuel Standard (RFS) between 2008 to 2016 and found:
 - multiview stereo run offline prior to training (on different data) for three different sources of supervision
 - albedo priors which vary the smoothing depending on the chromaticities of neighbouring pixels
 
-“shape-fromshading” in the wild},
+``shape-fromshading'' in the wild},
   copyright        = {arXiv.org perpetual, non-exclusive license},
   creationdate     = {2022-06-28T16:43:12},
   keywords         = {deep learning, autoencoder, shape from shading},
@@ -2015,7 +2015,7 @@ Without urgent Government action we risk:
 The Government should make a careful assessment of the climate change implications of the hybrid world and adopt policies to mitigate any negative impact.
 
 Addresses with details and potential solutions:
-• Digital inequality; e.g. “11\% of households do not have internet access”
+• Digital inequality; e.g. ``11\% of households do not have internet access''
 • Skills and training; Digital Skills Gap
 • Data and research; ``unless we have a robust evidence base to help us understand the impact of digitalisation on different communities, and the effectiveness of different digital services and interventions, we will not be able to make the most of the digital future''
 • Co-operation; Working in collaboration ``Communities have a wealth of knowledge about what will work best for their members, and it is by listening to their views and experiences that we can ensure that interventions will have the biggest, and best, impact.''
@@ -2105,7 +2105,7 @@ Includes the 5 whys},
   number           = {53},
   url              = {https://www.nature.com/articles/s41599-020-00550-7},
   volume           = {7},
-  comment          = {social media that posts that arouse anger are more likely to reach a large audience than those that encourage feelings of contentment. This means that whenever an event occurs — even a good one — naysayers have a larger megaphone than supporters.},
+  comment          = {social media that posts that arouse anger are more likely to reach a large audience than those that encourage feelings of contentment. This means that whenever an event occurs - even a good one - naysayers have a larger megaphone than supporters.},
   creationdate     = {2022-07-05T12:19:02},
   journal          = {Humanities and Social Sciences Communications},
   keywords         = {ethics, social media},
@@ -2157,7 +2157,7 @@ This could be useful methods for checking the impact of different augmentations 
   pages            = {e2108146119},
   url              = {https://www.pnas.org/doi/abs/10.1073/pnas.2108146119},
   volume           = {119},
-  abstract         = {Prudent risk management requires consideration of bad-to-worst-case scenarios. Yet, for climate change, such potential futures are poorly understood. Could anthropogenic climate change result in worldwide societal collapse or even eventual human extinction? At present, this is a dangerously underexplored topic. Yet there are ample reasons to suspect that climate change could result in a global catastrophe. Analyzing the mechanisms for these extreme consequences could help galvanize action, improve resilience, and inform policy, including emergency responses. We outline current knowledge about the likelihood of extreme climate change, discuss why understanding bad-to-worst cases is vital, articulate reasons for concern about catastrophic outcomes, define key terms, and put forward a research agenda. The proposed agenda covers four main questions: 1) What is the potential for climate change to drive mass extinction events? 2) What are the mechanisms that could result in human mass mortality and morbidity? 3) What are human societies' vulnerabilities to climate-triggered risk cascades, such as from conflict, political instability, and systemic financial risk? 4) How can these multiple strands of evidence—together with other global dangers—be usefully synthesized into an “integrated catastrophe assessment”? It is time for the scientific community to grapple with the challenge of better understanding catastrophic climate change.},
+  abstract         = {Prudent risk management requires consideration of bad-to-worst-case scenarios. Yet, for climate change, such potential futures are poorly understood. Could anthropogenic climate change result in worldwide societal collapse or even eventual human extinction? At present, this is a dangerously underexplored topic. Yet there are ample reasons to suspect that climate change could result in a global catastrophe. Analyzing the mechanisms for these extreme consequences could help galvanize action, improve resilience, and inform policy, including emergency responses. We outline current knowledge about the likelihood of extreme climate change, discuss why understanding bad-to-worst cases is vital, articulate reasons for concern about catastrophic outcomes, define key terms, and put forward a research agenda. The proposed agenda covers four main questions: 1) What is the potential for climate change to drive mass extinction events? 2) What are the mechanisms that could result in human mass mortality and morbidity? 3) What are human societies' vulnerabilities to climate-triggered risk cascades, such as from conflict, political instability, and systemic financial risk? 4) How can these multiple strands of evidence-together with other global dangers-be usefully synthesized into an ``integrated catastrophe assessment''? It is time for the scientific community to grapple with the challenge of better understanding catastrophic climate change.},
   comment          = {''risk of human extinction `dangerously underexplored''
 
 ``Understanding catastrophic climate scenarios can also inform policy interventions''},
@@ -2899,12 +2899,12 @@ Conclusion
   pages            = {343-373},
   url              = {https://www.sciencedirect.com/science/article/pii/0048733384900180},
   volume           = {13},
-  abstract         = {The purpose of the paper is to describe and explain sectoral patterns of technical change as revealed by data on about 2000 significant innovations in Britain since 1945. Most technological knowledge turns out not to be “information” that is generally applicable and easily reproducible, but specific to firms and applications, cumulative in development and varied amongst sectors in source and direction. Innovating firms principally in electronics and chemicals, are relatively big, and they develop innovations over a wide range of specific product groups within their principal sector, but relatively few outside. Firms principally in mechanical and instrument engineering are relatively small and specialised, and they exist in symbiosis with large firms, in scale intensive sectors like metal manufacture and vehicles, who make a significant contribution to their own process technology. In textile firms, on the other hand. most process innovations come from suppliers. These characteristics and variations can be classified in a three part taxonomy based on firms: (1) supplier dominated; (2) production intensive; (3) science based. They can be explained by sources of technology, requirements of users, and possibilities for appropriation. This explanation has implications for our understanding of the sources and directions of technical change, firms' diversification behaviour, the dynamic relationship between technology and industrial structure, and the formation of technological skills and advantages at the level of the firm. the region and the country.},
+  abstract         = {The purpose of the paper is to describe and explain sectoral patterns of technical change as revealed by data on about 2000 significant innovations in Britain since 1945. Most technological knowledge turns out not to be ``information'' that is generally applicable and easily reproducible, but specific to firms and applications, cumulative in development and varied amongst sectors in source and direction. Innovating firms principally in electronics and chemicals, are relatively big, and they develop innovations over a wide range of specific product groups within their principal sector, but relatively few outside. Firms principally in mechanical and instrument engineering are relatively small and specialised, and they exist in symbiosis with large firms, in scale intensive sectors like metal manufacture and vehicles, who make a significant contribution to their own process technology. In textile firms, on the other hand. most process innovations come from suppliers. These characteristics and variations can be classified in a three part taxonomy based on firms: (1) supplier dominated; (2) production intensive; (3) science based. They can be explained by sources of technology, requirements of users, and possibilities for appropriation. This explanation has implications for our understanding of the sources and directions of technical change, firms' diversification behaviour, the dynamic relationship between technology and industrial structure, and the formation of technological skills and advantages at the level of the firm. the region and the country.},
   comment          = {Using database of innovations that are labelled according to their sector, this paper makes a number of observations and theories about the nature of innovation in Britain, accepting that the database does not contain a complete view [Iz: it doesn't contain knowledge/data industries and innovation].
 
 Because the data are not complete, don't attempt to make statistical inference but do cross reference with statistical analysis for US by Scherer (1982)
 
-Consider questions like “science and technology push versus demand pull” (see also Scherer and Schmookler refs), whether product or process innovations dominate, and the importance of organisation size.
+Consider questions like ``science and technology push versus demand pull'' (see also Scherer and Schmookler refs), whether product or process innovations dominate, and the importance of organisation size.
 
 In general, they find that it is very hard to make generalisations across sectors.
 
@@ -3168,7 +3168,7 @@ Goes on to looks at specifics of each country and identify the consequences of d
   author           = {Bengt-Åke Lundvall},
   date             = {2007},
   journaltitle     = {Industry and Innovation},
-  title            = {National Innovation Systems—Analytical Concept and Development Tool},
+  title            = {National Innovation Systems-Analytical Concept and Development Tool},
   doi              = {10.1080/13662710601130863},
   eprint           = {https://doi.org/10.1080/13662710601130863},
   number           = {1},
@@ -3356,7 +3356,7 @@ Discussions of developmental state and also public enterprises and Public-Privat
   volume           = {15},
   comment          = {Conclude that decoupling rates are not enough
 
-''A recent review suggest that strategies towards ​efficiency have to be complemented by those pushing ​sufficiency (Parrique et al 2019), that is, `the dir​ect downscaling of economic production in many ​sectors and parallel reduction of consumption' ​(p 3). Although concrete political strategies towards ​sufficiency—or degrowth—are still fragmented and ​diverse, they may include restrictive supply-side ​policy instruments targeting fossil fuels (instead of ​relative efficiency improvements), redistribution (of ​work and leisure, natural resources and wealth), ​a decentralization of the economy or new social ​security institutions (that complement the growth​ oriented welfare state). Recently suggested policies ​include moratoria on resource extraction and new ​infrastructures (e.g. coal power plants, highways, air​ports), bans on harmful activities (e.g. fracking, coal ​mining), the reduction of working hours and redis​tributive taxation, instead of just putting a price on ​resources and emissions (Schneider et al 2010, Kallis ​2011, Koch 2013, Sekulova et al 2013, Jackson 2016, ​Green and Denniss 2018, Hickel and Kallis 2019). A ​new study suggests, however, that even energy suffi​ciency actions may be associated with rebound effects ​and negative spillovers (Sorrell et al 2020).''
+''A recent review suggest that strategies towards ​efficiency have to be complemented by those pushing ​sufficiency (Parrique et al 2019), that is, `the dir​ect downscaling of economic production in many ​sectors and parallel reduction of consumption' ​(p 3). Although concrete political strategies towards ​sufficiency-or degrowth-are still fragmented and ​diverse, they may include restrictive supply-side ​policy instruments targeting fossil fuels (instead of ​relative efficiency improvements), redistribution (of ​work and leisure, natural resources and wealth), ​a decentralization of the economy or new social ​security institutions (that complement the growth​ oriented welfare state). Recently suggested policies ​include moratoria on resource extraction and new ​infrastructures (e.g. coal power plants, highways, air​ports), bans on harmful activities (e.g. fracking, coal ​mining), the reduction of working hours and redis​tributive taxation, instead of just putting a price on ​resources and emissions (Schneider et al 2010, Kallis ​2011, Koch 2013, Sekulova et al 2013, Jackson 2016, ​Green and Denniss 2018, Hickel and Kallis 2019). A ​new study suggests, however, that even energy suffi​ciency actions may be associated with rebound effects ​and negative spillovers (Sorrell et al 2020).''
 
 Find very little evidence of absolute decoupling, and these only for short period. Some evidence of relative decoupling. Mainly decoupling is due to efficiency and so little decoupling from energy used. No evidence that current rates are enough to reach climate goals. Also, decoupling was for production not consumption. Some evidence of reducing in material resource use or ``dematerialisation''. 
 
@@ -3404,7 +3404,7 @@ So it's no technical dynamism but increasing stagnation
 
 The gap between productivity and output growth determines the demand for labour. The automation discourse says that jobs are being lost to automation (productivity) but this book argues that we have overcapacity and so demand relative to output is falling. P39
 
-Major destroyer of livelihoods in the 20th century was not “silicon capitalism” but nitrogen capitalism - the green revolution p42
+Major destroyer of livelihoods in the 20th century was not ``silicon capitalism'' but nitrogen capitalism - the green revolution p42
 
 With increasing unemployment in 70s and 80s, and beyond, Governments changed welfare payments form short-term support to an inducement to work (by reducing their value) p47
 
@@ -3414,7 +3414,7 @@ Originally, job protection was for those job taken by the `main breadwinner'. Ot
 
 Keynesian stimulation was attempted as divestment increased from 70s. But this counter-cyclical investment didn't stimulate high economic growth, private investment was not encouraged despite low interest rates p66-8
 
-Keynes said that such conditions “economic maturity” require the shrinking of labour supply, e.g. a reduction in working week rather than in increase in the labour demand p69
+Keynes said that such conditions ``economic maturity'' require the shrinking of labour supply, e.g. a reduction in working week rather than in increase in the labour demand p69
 
 This was also Beveridge's 1944 plan, but it wasn't enacted
 
@@ -3422,9 +3422,9 @@ Due to competition, people should by the cheapest product. If productivity canno
 
 OECD was formed to increase labour flexibility i.e. reduce labour protections p61
 
-“Automation is lot like global warming: when people take it seriously, they find themselves willing to consider revisions to the basic structure of social life that they otherwise would have thought impossible” p65
+``Automation is lot like global warming: when people take it seriously, they find themselves willing to consider revisions to the basic structure of social life that they otherwise would have thought impossible'' p65
 
-Large asset owners will lose power as the state invests. They therefore threaten “capital strike” to prevent state investment, thus “radical Keysianism”. Beveridge was defeated by the capitalists p70-1
+Large asset owners will lose power as the state invests. They therefore threaten ``capital strike'' to prevent state investment, thus ``radical Keysianism''. Beveridge was defeated by the capitalists p70-1
 
 There's a discussion of UBI, by both left- and right-wing versions p72-9
 
@@ -3434,11 +3434,11 @@ Argue that the post-scarcity world and the steps needed to get there need to be 
 
 Historic discussions of post-scarcity: The ancient Greeks distinguished the free world (citizens) from the necessary world (slaves). Thomas More divided a person's life into these realms - emancipating servant and this influence Marx and others p83-6
 
-“Once necessity is assured, everyone is free to develop their individuality outside the bounds of any given community” p90
+``Once necessity is assured, everyone is free to develop their individuality outside the bounds of any given community'' p90
 
-“The first thing people would actually do in a post-scarcity world … work to mitigate or reverse climate change and to make up for the centuries of inequality that followed colonialism” p92-3
+``The first thing people would actually do in a post-scarcity world … work to mitigate or reverse climate change and to make up for the centuries of inequality that followed colonialism'' p92-3
 
-“Economic growth never frees us from the need to grow more” p93},
+``Economic growth never frees us from the need to grow more'' p93},
   creationdate     = {2022-10-19T18:46:05},
   keywords         = {economics, technology, work},
   modificationdate = {2022-11-25T22:41:46},
@@ -3498,7 +3498,7 @@ on the use of greenhouse gas removals to meet our targets.''
 
 Climate change to play important role in financial regulation via the Bank of Englad and Financial Conduct Authority.
 
-Green jobs taskforce reported in July 2021 with three themes across the “life cycle” of green jobs: driving investment in net zero to support good quality green jobs in the UK; building pathways into good green careers; and supporting workers in the high carbon economy to transition.
+Green jobs taskforce reported in July 2021 with three themes across the ``life cycle'' of green jobs: driving investment in net zero to support good quality green jobs in the UK; building pathways into good green careers; and supporting workers in the high carbon economy to transition.
 
 Principles underpinning green public and business choices
 1. Minimise the `ask' by sending clear regulatory signals
@@ -3560,7 +3560,7 @@ Neglected issues are population growth and implications of degrowth for developi
   volume           = {14},
   comment          = {The Planetary Boundaries paper
 
-''The proposed concept of “planetary boundaries” lays the groundwork for shifting our approach to governance and management, away from the essentially sectoral analyses of limits to growth aimed at minimizing negative externalities, toward the estimation of the safe space for human development. Planetary boundaries define, as it were, the boundaries of the “planetary playing field” for humanity if we want to be sure of avoiding major human-induced environmental change on a global scale.''
+''The proposed concept of ``planetary boundaries'' lays the groundwork for shifting our approach to governance and management, away from the essentially sectoral analyses of limits to growth aimed at minimizing negative externalities, toward the estimation of the safe space for human development. Planetary boundaries define, as it were, the boundaries of the ``planetary playing field'' for humanity if we want to be sure of avoiding major human-induced environmental change on a global scale.''
 
 From CosmeSO2017: ``suggests that the period of stability that Earth's environment experienced during the last millennia is endangered by human activities.''},
   creationdate     = {2022-10-21T12:49:06},
@@ -3735,7 +3735,7 @@ And market-fixing measures, Pigou taxes - internalisation of externalities - for
   url              = {https://www.theccc.org.uk/publication/sensitive-intervention-points-to-achieve-net-zero-emissions-sixth-carbon-budget-policy-advisory-group/},
   comment          = {Using our complexity science lens, we isolate 9 categories of interventions to accelerate action, as follows. 
 
-First, public engagement on climate could be stronger. As recently as March 2020, 61\% of the British public were either completely unaware of the concept of “net zero emissions” (42\%) or had heard `hardly anything about it' (19\%) (BEIS, 2020b). These figures are improving, however. By September 2020, 53\% had heard nothing (30\%) or hardly anything (23\%) about net zero. The announcement of the Prime Minister's “Ten Point Plan” in November 2020 has also presumably increased awareness. Deeper public engagement with the changes ahead is necessary (see section 3.1). 
+First, public engagement on climate could be stronger. As recently as March 2020, 61\% of the British public were either completely unaware of the concept of ``net zero emissions'' (42\%) or had heard `hardly anything about it' (19\%) (BEIS, 2020b). These figures are improving, however. By September 2020, 53\% had heard nothing (30\%) or hardly anything (23\%) about net zero. The announcement of the Prime Minister's ``Ten Point Plan'' in November 2020 has also presumably increased awareness. Deeper public engagement with the changes ahead is necessary (see section 3.1). 
 
 Second, the transition, while net positive, will create winners and losers. The losers should know that they will be supported through the transition to ensure social justice (section 3.2). Without such support, progress could falter or stop completely. 
 
@@ -3878,14 +3878,14 @@ Evolutionary interactions (within organisations, between organisations, between 
   date             = {2016},
   title            = {Innovative Enterprise and the Theory of the Firm},
   publisher        = {John Wiley \& Sons Ltd},
-  comment          = {''The problem is that adherence to the theory of the market economy prevents the economist from understanding the microeconomic sources of productivity growth in the economy. It is organisations—including household families, business enterprises and government agencies—and not markets that invest in the productive capabilities embodied in physical and human capital that generate productivity.''
+  comment          = {''The problem is that adherence to the theory of the market economy prevents the economist from understanding the microeconomic sources of productivity growth in the economy. It is organisations-including household families, business enterprises and government agencies-and not markets that invest in the productive capabilities embodied in physical and human capital that generate productivity.''
 
 ''In sum, the theory of the firm in perfect competition is a firm in which entrepreneurship and management play no roles.''
 
 Marx:
 ''If all commodities exchange for the value of the quantities of labour embodied in them, Marx asked, what is the source of capitalist profit, i.e. surplus value?''
 
-''Marx argued that the tendency of capitalist development was to generate a `reserve army' of unemployed labour that would keep wages at a culturally determined minimum—the dark side of market forces —while giving capitalist employers the power to extract high levels of labour effort, and hence surplus value, from their employees in the production process''
+''Marx argued that the tendency of capitalist development was to generate a `reserve army' of unemployed labour that would keep wages at a culturally determined minimum-the dark side of market forces -while giving capitalist employers the power to extract high levels of labour effort, and hence surplus value, from their employees in the production process''
 
 Marx predicted that automation would results in male workers being replaced by cheaper labour - women and children. This didn't happen because cooperation between workers and capitalists resulted in increase in productivity even with increased automation. Further, innovation is driven by this process leading to the ``innovative enterprise''.
 
@@ -4104,7 +4104,7 @@ Keynes's impetus to write general theory … guess on to discuss with analysing 
   doi              = {https://doi.org/10.1016/j.jclepro.2020.121382},
   url              = {https://www.sciencedirect.com/science/article/abs/pii/S0959652620314293},
   volume           = {262},
-  comment          = {Spash (2017, p. 27) argues that “humanity would do better to create an economic system that is smaller by design, not disaster”.
+  comment          = {Spash (2017, p. 27) argues that ``humanity would do better to create an economic system that is smaller by design, not disaster''.
 
 Paper summarising the literature on degrowth and connects its to business. Lots of useful points and discussion: 
 Sufficiency
@@ -4297,7 +4297,7 @@ Market shaping needs to:
 
 ``Increasingly, phenomena like scientific hype, fashionable fields, biases against reporting negative results, and pressures to publish are recorded in the literature''
 
-``Because scientists are constantly competing for resources at ever more diverse levels they are incentivized—intentionally or unintentionally—to pursue the same research questions and inflate the explanatory merits of their research programs''
+``Because scientists are constantly competing for resources at ever more diverse levels they are incentivized-intentionally or unintentionally-to pursue the same research questions and inflate the explanatory merits of their research programs''
 
 `` `a strategic game is being played… in which being first is more important than going in the right direction' (Rip 2009, p. 669)''},
   creationdate     = {2022-11-05T17:10:12},
@@ -4332,7 +4332,7 @@ Innovation is rarely a goal in itself
 
 ``Problems to be mitigated by innovation policy must be identified and specified in innovation terms ... system, i.e. a low innovation intensity (or a low propensity to innovate) of a certain category of innovations (product, process, etc.)''
 
-quoting Edquist and Zabala-Iturriagagoitia, 2013: it is necessary to also know the causes behind the problem identified — at least the most important ones
+quoting Edquist and Zabala-Iturriagagoitia, 2013: it is necessary to also know the causes behind the problem identified - at least the most important ones
 
 Choice of instruments:
 1. a primary selection of the specific instruments
@@ -4510,7 +4510,7 @@ SCOT sits within the Science and Technologies Studies (STS) field (this is discu
 
 ``Evolutionary economics has two complementary components, which are relevant for transitions and the MLP. Macro-evolution addresses long-term techno-economic patterns ... Schumpeter (1939: 102) ... Micro-evolution concerns mechanisms of variation, selection and retention that underlie genealogical lineages and trajectories ... '' NelsonW1982. The ideas of transition are part of MLP (later MLP accommodates more gradual transitions, however). The regime, technological trajectory and path dependence in MLP are derived from evolutionary economics. Other aspect of MLP come from evolutionary biology.
  
-Neo-institutional theory: Institutional theory is important, because “rules, norms, and belief systems undergird all stable social systems, including economic systems” (Scott, 2008: 437). Fits especially with the regimes aspect.
+Neo-institutional theory: Institutional theory is important, because ``rules, norms, and belief systems undergird all stable social systems, including economic systems'' (Scott, 2008: 437). Fits especially with the regimes aspect.
 
 
 ``Institutional theory emphasizes that organizations operate not only in economic environments, but also in institutional environments'' - competition is for social fitness, which arises from appropriateness or legitimacy. These may influence reputation, license-to-operate, access to capital and government support are 
@@ -4636,7 +4636,7 @@ conclude:
   series           = {Handbook of Economic Growth},
   url              = {https://www.sciencedirect.com/science/article/pii/S157406840501018X},
   volume           = {1},
-  abstract         = {A general purpose technology or GPT is a term coined to describe a new method of producing and inventing that is important enough to have a protracted aggregate impact. Electricity and information technology (IT) probably are the two most important GPTs so far. We analyze how the U.S. economy reacted to them. We date the Electrification era from 1894 until 1930, and the IT era from 1971 until the present. While we document some differences between the two technologies, we follow David [In: Technology and Productivity: The Challenge for Economic Policy (1991) 315-347] and emphasize their similarities. Our main findings are: 1.Productivity growth in the two GPT eras tended to be lower than it was in other periods, with productivity slowdowns taking place at the start of the two eras and the IT era slowdown stronger than that seen during Electrification.2.Both GPTs were widely adopted, but electricity's adoption was faster and more uniform over sectors.3.Both improved as they were adopted, but measured by its relative price decline, IT has shown a much faster improvement than Electricity did.4.Both have spawned innovation, but here, too, IT dominates Electricity in terms of the number of patents and trademarks issued.5.Both were accompanied by a rise in “creative destruction” and turbulence as measured by the entry and exit of firms, by mergers and takeovers, and by changing valuations on the stock exchange. In sum, Electrification spread faster than IT has been spreading, and it did so more evenly and broadly over sectors. Also, IT comprises a smaller fraction of the physical capital stock than electrified machinery did at its corresponding stage. On the other hand, IT seems to be technologically more dynamic; the ongoing spread of IT and its continuing precipitous price decline are reasons for optimism about productivity growth in the 21st century.},
+  abstract         = {A general purpose technology or GPT is a term coined to describe a new method of producing and inventing that is important enough to have a protracted aggregate impact. Electricity and information technology (IT) probably are the two most important GPTs so far. We analyze how the U.S. economy reacted to them. We date the Electrification era from 1894 until 1930, and the IT era from 1971 until the present. While we document some differences between the two technologies, we follow David [In: Technology and Productivity: The Challenge for Economic Policy (1991) 315-347] and emphasize their similarities. Our main findings are: 1.Productivity growth in the two GPT eras tended to be lower than it was in other periods, with productivity slowdowns taking place at the start of the two eras and the IT era slowdown stronger than that seen during Electrification.2.Both GPTs were widely adopted, but electricity's adoption was faster and more uniform over sectors.3.Both improved as they were adopted, but measured by its relative price decline, IT has shown a much faster improvement than Electricity did.4.Both have spawned innovation, but here, too, IT dominates Electricity in terms of the number of patents and trademarks issued.5.Both were accompanied by a rise in ``creative destruction'' and turbulence as measured by the entry and exit of firms, by mergers and takeovers, and by changing valuations on the stock exchange. In sum, Electrification spread faster than IT has been spreading, and it did so more evenly and broadly over sectors. Also, IT comprises a smaller fraction of the physical capital stock than electrified machinery did at its corresponding stage. On the other hand, IT seems to be technologically more dynamic; the ongoing spread of IT and its continuing precipitous price decline are reasons for optimism about productivity growth in the 21st century.},
   comment          = {Bresnahan and Trajtenberg (1996) argue that a GPT should have the following three characteristics:
 1. Pervasiveness - The GPT should spread to most sectors.
 2. Improvement - The GPT should get better over time and, hence, should keep lowering the costs of its users.
@@ -4696,7 +4696,7 @@ Considers the last 5 major recessions (1920-21, 1929-32, 1973-75, 1979-82 and 19
   publisher        = {Oxford University Press},
   url              = {https://doi.org/10.1093/0199241236.003.0004},
   abstract         = {{This book is mostly about demand, and how in the short term fluctuations in demand cause fluctuations in output and productivity growth. Over the longer term, major variations in growth rates have undoubtedly originated from the supply rather than the demand side. The aim of this chapter is to summarize what is known in general about variations in the rate of growth; and to argue that the kind of effects that supply-side factors have is different from what is needed to explain the abrupt short-term falls in output that occur in major recessions. The discussion thus touches on a large subject of which knowledge is incomplete, but since its relevance is indirect, discussion is brief and touches only on what is essential for the present purpose: Sect. 4.1 summarizes what is known about variations in growth rates; Sect. 4.2 first gives a general explanation--eclectic but not basically novel for the process of growth, and then goes on to offer explanations for some particular ways in which growth rates have varied since 1920; Sect. 4.3 summarizes conclusions. There are two short appendices: Appendix A4.l is a note on growth accounting and two other studies of growth; Appendix A4.2 gives estimates of the growth of output and exports of manufactures of six countries from 1870 to 1970.}},
-  comment          = {``The conclusion I come to is that major long-term variations in the rate of growth of productivity—in the same country over time and also between countries—have probably originated (chiefly) on the supply side. On the other hand, the kind of abrupt short-term falls in output, productivity, and employment that occur in major recessions—usually in many countries simultaneously or at nearly the same time—must have originated largely or entirely from the demand side, and must occur essentially through the effect of recession on employment and on (human and physical) investment''},
+  comment          = {``The conclusion I come to is that major long-term variations in the rate of growth of productivity-in the same country over time and also between countries-have probably originated (chiefly) on the supply side. On the other hand, the kind of abrupt short-term falls in output, productivity, and employment that occur in major recessions-usually in many countries simultaneously or at nearly the same time-must have originated largely or entirely from the demand side, and must occur essentially through the effect of recession on employment and on (human and physical) investment''},
   creationdate     = {2022-11-12T19:48:31},
   keywords         = {economics, shocks, recession, supply, demand},
   modificationdate = {2022-11-27T19:51:46},
@@ -4751,7 +4751,7 @@ Say's Law p116},
   issue            = {2},
   pages            = {165--178},
   volume           = {33},
-  abstract         = {Production was at the heart of economics from the days of Classical economics. However, with the rise of Neoclassical economics in the late 19th century, production has lost its status as the ultimate interest of economics. Several opportunities for fruitful integration of alternative streams of economics research—Evolutionary, Structuralist and Keynesian in particular—have been also missed. Even the humanist approaches to development, such as Sen's Human Capability Approach, paid little attention to the domain of production. In this article, we argue that the fragmentation of the production-centred paradigm has weakened both academic research and policy-making related to economic development. We introduce and discuss eight articles developed around the special issue theme of Bringing Production Back into Development. We argue that a renewed `productionist' agenda is essential to address the structural challenges faced by developing countries, even more so after the revelation of structural weaknesses by the pandemic.},
+  abstract         = {Production was at the heart of economics from the days of Classical economics. However, with the rise of Neoclassical economics in the late 19th century, production has lost its status as the ultimate interest of economics. Several opportunities for fruitful integration of alternative streams of economics research-Evolutionary, Structuralist and Keynesian in particular-have been also missed. Even the humanist approaches to development, such as Sen's Human Capability Approach, paid little attention to the domain of production. In this article, we argue that the fragmentation of the production-centred paradigm has weakened both academic research and policy-making related to economic development. We introduce and discuss eight articles developed around the special issue theme of Bringing Production Back into Development. We argue that a renewed `productionist' agenda is essential to address the structural challenges faced by developing countries, even more so after the revelation of structural weaknesses by the pandemic.},
   creationdate     = {2022-11-13T11:56:24},
   keywords         = {economics, production},
   modificationdate = {2022-11-19T11:33:35},
@@ -4805,7 +4805,7 @@ Proposes New Developmentalist Perspective
 Looks at Sustainable Development Goals (SDGs) 
 * Undervaluing of production
 
-``point out the critical need to understand the trade-offs between different sustainability dimensions—social, environmental and economic—and the need to reconcile them in a way that allows developing countries to transform their production structure and create good employment.''},
+``point out the critical need to understand the trade-offs between different sustainability dimensions-social, environmental and economic-and the need to reconcile them in a way that allows developing countries to transform their production structure and create good employment.''},
   creationdate     = {2022-11-13T11:58:05},
   keywords         = {economics, production, organisation, work, development},
   modificationdate = {2022-11-25T22:41:04},
@@ -5042,9 +5042,9 @@ November 2001 the European Commission had started formal negotiations on an EU D
 
 July 2002 the UK government introduced the first financial incentive: a fuel duty discount only for biodiesel (20p per litre)
 
-2003 Department of Trade and Industry (DTI)3 published an Energy White Paper considered biofuels as an “important potential route for achieving the goal of zero-carbon transport, creating new opportunities for agriculture in the UK as well as globally” (DTI, 2003: 69). This was a policy change from previous focus on hydrogen fuel.
+2003 Department of Trade and Industry (DTI)3 published an Energy White Paper considered biofuels as an ``important potential route for achieving the goal of zero-carbon transport, creating new opportunities for agriculture in the UK as well as globally'' (DTI, 2003: 69). This was a policy change from previous focus on hydrogen fuel.
 
-Later in 2003 the European Commission issued the first EU Biofuels Directive, initiating an EU-wide biofuel policy (EU, 2003). The Directive set non-binding “reference” targets through 2010, requiring increasing proportions of all diesel and petrol sold in Member States to be biofuels
+Later in 2003 the European Commission issued the first EU Biofuels Directive, initiating an EU-wide biofuel policy (EU, 2003). The Directive set non-binding ``reference'' targets through 2010, requiring increasing proportions of all diesel and petrol sold in Member States to be biofuels
 
 In 2003 Parliament's Environment, Food and Rural Affairs Committee (EFRAC) acknowledged lack of knowledge on impacts and recommended the development of an auditing system on biofuels' environmental and socio-economic impacts in producer countries which UK gov doubted would be practically feasible
 
@@ -5056,7 +5056,7 @@ Gallagher Review 2008 [official enquiry on biofuels] acknowledged drawbacks of b
 
 This led to a slow-down UK biofuel targets in 2009 and increased R\&D funding for second generation biofuels.
 
-https://doi.org/10.1068/c09206j argued that biofuel advocates “successfully transplanted their ecomodernist discourse into policy makers' consciousness and vocabularies” saying that the advocates' discourse had “superior appeal” compared to biofuel critics.
+https://doi.org/10.1068/c09206j argued that biofuel advocates ``successfully transplanted their ecomodernist discourse into policy makers' consciousness and vocabularies'' saying that the advocates' discourse had ``superior appeal'' compared to biofuel critics.
 
 By 2008 UK targets were explicitly defended as `cautious' in response to high-profile calls for a moratorium, and were eventually delayed in 2009. This caution relates to the risk of locking in a nascent industry for first-generation biofuels, which the UK government initially presented as environmentally and socio-economically risky and excessively expensive (EFRAC, 2004gr: 6; HM Govt, 2004: 2).
 
@@ -5820,7 +5820,7 @@ MMT},
 
 ``Higher levels of debt do have downsides. They could make it harder for governments to summon the political will to stimulate the economy in a downturn. But saying that a country would be better off with lower debt is not the same as saying that it would be better off lowering its debt. The risks associated with high debt levels are small relative to the harm cutting deficits would do.''
 
-``There is a widely held misconception that the deficit has risen primarily because government programs have grown more generous. Not so. Deficits have ballooned because a series of tax cuts have dramatically reduced government revenue below past projections and historical levels. The tax cuts passed by Presidents George W. Bush and Donald Trump totaled three percent of gdp—much more than the projected increases in entitlement spending over the next 30 years.''
+``There is a widely held misconception that the deficit has risen primarily because government programs have grown more generous. Not so. Deficits have ballooned because a series of tax cuts have dramatically reduced government revenue below past projections and historical levels. The tax cuts passed by Presidents George W. Bush and Donald Trump totaled three percent of gdp-much more than the projected increases in entitlement spending over the next 30 years.''
 
 Advocates the ``do-no-harm approach'': focus on important investments but do no harm.
 
@@ -5859,7 +5859,7 @@ Describes a much more nuanced economic approach of Hoover than the simple-put ``
   comment          = {A mainstream perspective on Fiscal Consolidation and fiscal deficit
 
 
-``Although the “optimal” size of government is not known, an accepted tenet of public finance is that beyond some level of revenue collection, the marginal net social costs - including the excess burden of taxation - of additional public expenditure increase more than proportionately with the additional taxation needed to finance spending. Against that background and given the current high level of public spending in many countries and the future spending pressures due to population ageing, the largest part of consolidation probably should consist of cuts in public spending. Since many countries rely on so-called tax expenditures for the pursuit of selected policy goals (e.g., home ownership), the reduction or elimination of base-eroding tax preferences will appear as revenue enhancements rather than spending cuts. In other cases where spending is low, there may be a case to put greater emphasis on revenue measures.''},
+``Although the ``optimal'' size of government is not known, an accepted tenet of public finance is that beyond some level of revenue collection, the marginal net social costs - including the excess burden of taxation - of additional public expenditure increase more than proportionately with the additional taxation needed to finance spending. Against that background and given the current high level of public spending in many countries and the future spending pressures due to population ageing, the largest part of consolidation probably should consist of cuts in public spending. Since many countries rely on so-called tax expenditures for the pursuit of selected policy goals (e.g., home ownership), the reduction or elimination of base-eroding tax preferences will appear as revenue enhancements rather than spending cuts. In other cases where spending is low, there may be a case to put greater emphasis on revenue measures.''},
   creationdate     = {2022-12-03T13:00:01},
   keywords         = {economics, policy},
   modificationdate = {2022-12-09T09:08:50},
@@ -6687,7 +6687,7 @@ Also See Freeman1995 for discussion of ST(I) - linear - approach  compared to (D
   pages            = {100068},
   url              = {https://www.sciencedirect.com/science/article/pii/S2666920X22000236},
   volume           = {3},
-  abstract         = {The traditional “one size fits all” education system has been largely criticized in recent years on the ground of its lacking the capacity to meet individual student needs. Global education systems are leaning towards a more personalized, student-centered approach. Innovations like Big Data, Machine Learning, and Artificial Intelligence (AI) have given the modern-day technology to accommodate the distinctive features of human beings - smart machines and computers have been built to understand individual-specific needs. This opens an avenue for “personalization” in the education sector. From, mushrooming of Education Technology (EdTech) start-ups to government funding in AI research, it is evident that the next generation educational reforms would take a quantum leap forward piloted by Big Data analysis and AI. The objective of this paper is to organize the vast literature on the use of AI for personalization of education and to shed light on the key themes by which an AI-driven approach makes structural modifications to the existing education system. To this effect, the paper employed a systematic review using a Human-In-The-Loop natural language processing model of past two years' literature (2019-2021) in English language from IEEE Xplore on countries China, India and the USA. This process yielded more than 2000 search results at first and these were eventually shortlisted to 353 relevant papers for in-depth analysis. Being the pioneers in EdTech innovations, insights from research done in these three countries provides valuable input for the development of global education systems and research. The findings bring forward AI's success in catering to specific learning requirements, learning habits, and learning abilities of students and guiding them into optimized learning paths across all three countries. Not just that, it is also evident from the literature that AI augments educational content, customizes it for any individual according to their needs, and raises the flag of caution for anticipated learning difficulties. This recalibrates the role of instructors as well as optimizes the teaching-learning environment for a better learning experience. The upward trajectory of educational development with AI opens a new horizon of personalized education for the future generation, but also comes with its challenges. Data privacy issues, availability of digital resources, and affordability constraints have been reported in the recent literature as impediments in the way of promoting such technologies for day-to-day practice.},
+  abstract         = {The traditional ``one size fits all'' education system has been largely criticized in recent years on the ground of its lacking the capacity to meet individual student needs. Global education systems are leaning towards a more personalized, student-centered approach. Innovations like Big Data, Machine Learning, and Artificial Intelligence (AI) have given the modern-day technology to accommodate the distinctive features of human beings - smart machines and computers have been built to understand individual-specific needs. This opens an avenue for ``personalization'' in the education sector. From, mushrooming of Education Technology (EdTech) start-ups to government funding in AI research, it is evident that the next generation educational reforms would take a quantum leap forward piloted by Big Data analysis and AI. The objective of this paper is to organize the vast literature on the use of AI for personalization of education and to shed light on the key themes by which an AI-driven approach makes structural modifications to the existing education system. To this effect, the paper employed a systematic review using a Human-In-The-Loop natural language processing model of past two years' literature (2019-2021) in English language from IEEE Xplore on countries China, India and the USA. This process yielded more than 2000 search results at first and these were eventually shortlisted to 353 relevant papers for in-depth analysis. Being the pioneers in EdTech innovations, insights from research done in these three countries provides valuable input for the development of global education systems and research. The findings bring forward AI's success in catering to specific learning requirements, learning habits, and learning abilities of students and guiding them into optimized learning paths across all three countries. Not just that, it is also evident from the literature that AI augments educational content, customizes it for any individual according to their needs, and raises the flag of caution for anticipated learning difficulties. This recalibrates the role of instructors as well as optimizes the teaching-learning environment for a better learning experience. The upward trajectory of educational development with AI opens a new horizon of personalized education for the future generation, but also comes with its challenges. Data privacy issues, availability of digital resources, and affordability constraints have been reported in the recent literature as impediments in the way of promoting such technologies for day-to-day practice.},
   comment          = {assimilates recent research trends on the incorporation of technology for personalized education in the three top EdTech hubs of the world: the United States, China, and India
 
 EdTech},
@@ -7071,7 +7071,7 @@ Emphasis on more work on democratic wellbeing, including more indicators in the 
   pages            = {1073-1087},
   url              = {https://www.sciencedirect.com/science/article/pii/0305750X9600023X},
   volume           = {24},
-  abstract         = {Coproduction is a process through which inputs from individuals who are not “in” the same organization are transformed into goods and services. Two cases are presented — one from Brazil and one from Nigeria — where public officials play a major role. In Brazil, public officials actively encourage a high level of citizen input to the production of urban infrastructure. In Nigeria, public officials discourage citizen contributions to primary education. The third section of the paper provides a brief overview of the theory of coproduction and its relevance for understanding the two cases. The last section addresses the implications of coproduction in polycentric systems for synergy and development.},
+  abstract         = {Coproduction is a process through which inputs from individuals who are not ``in'' the same organization are transformed into goods and services. Two cases are presented - one from Brazil and one from Nigeria - where public officials play a major role. In Brazil, public officials actively encourage a high level of citizen input to the production of urban infrastructure. In Nigeria, public officials discourage citizen contributions to primary education. The third section of the paper provides a brief overview of the theory of coproduction and its relevance for understanding the two cases. The last section addresses the implications of coproduction in polycentric systems for synergy and development.},
   comment          = {``Coproduction implies that citizens can play an active role in producing public goods and services of consequence to them''
 
 Example from Brazil whereby citizens were involved in digging and installing small feeder lines for water and sanitation which could then be linked into the lrager trunk lines. This meant it could be away from traffic and thus much cheaper and locals could continue to maintain the feeder lines.
@@ -7152,7 +7152,7 @@ Not sure if this is why the Austerity budgets...
 sustainability. Ensure full independence for the recently created Office for Budget Responsibility.
 * Reform the regulatory framework for the financial sector. Ensure appropriate regulation and supervision
 of the financial system, both through national measures and constructive engagement at the international
-and European level. Create a “firewall” between high risk investment banking and commercial banking.
+and European level. Create a ``firewall'' between high risk investment banking and commercial banking.
 * Improve educational outcomes. Increase participation in quality early-childhood education. Improve
 educational outcomes and skill formation, especially among disadvantaged children. Discourage early
 leaving from the education system. Increase the quality of vocational training and the availability of
@@ -7297,7 +7297,7 @@ Tests the hypothesis against three case studies: UK's Government Digital Service
 
 New connecting routines were created in all three cases, such as through `democratising' of innovation.
 
-``In terms of shaping — executing or implementing — new activities, both GDS and Barcelona offer more mature cases as Vinnova's implementation processes are at earlier stages.''
+``In terms of shaping - executing or implementing - new activities, both GDS and Barcelona offer more mature cases as Vinnova's implementation processes are at earlier stages.''
 
 Sources of dynamic capabilities:
 1. political leadership
@@ -7696,7 +7696,7 @@ Some conflict between serving needs of funders (government or business) and need
   pages            = {161--165},
   url              = {https://onlinelibrary.wiley.com/doi/10.1111/puar.13202},
   volume           = {18},
-  comment          = {``Agencies are now changing their project management techniques and even procurement practices, incorporating new values and methods that are foreign to classically “bureaucratic” organizations''
+  comment          = {``Agencies are now changing their project management techniques and even procurement practices, incorporating new values and methods that are foreign to classically ``bureaucratic'' organizations''
 
 Core Values of Agile
 1. Individuals and interactions over processes and tools
@@ -7726,7 +7726,7 @@ Source: Beck et al. (2001).
 ``agile emphasizes bottom-up change over top-down direction (or even
 outside-in from vendors or consultants)''
 
-``Agile Is Antithetical to Many Typical Bureaucratic Line Organizations...managers who need to take responsibility for actions may not be willing to do so given how cross-functional agile teams work ... If experimentation is not part of the toolbox, and if bureaus value organizational reputation and avoid public failures, agile never gains traction ... in organizations largely characterized by “we have seen this before, let's wait until the next wave comes in,” traditionalists could see agile as another fad that will be replaced''},
+``Agile Is Antithetical to Many Typical Bureaucratic Line Organizations...managers who need to take responsibility for actions may not be willing to do so given how cross-functional agile teams work ... If experimentation is not part of the toolbox, and if bureaus value organizational reputation and avoid public failures, agile never gains traction ... in organizations largely characterized by ``we have seen this before, let's wait until the next wave comes in,'' traditionalists could see agile as another fad that will be replaced''},
   creationdate     = {2023-01-17T13:04:51},
   keywords         = {policy, transformation},
   modificationdate = {2023-03-12T20:21:40},
@@ -7761,7 +7761,7 @@ burdensome enough that low-income workers seek professional tax preparation help
 
 ``Shifting burdens away from citizens requires a well-functioning administrative state''
 
-``Republicans figured out how to build a politics of burdens that Democrats have been unable or unwilling to develop. Republicans have done so despite the fact that in other areas—such as the regulation of businesses, campaign donations, or firearms—they have also been successful in opposing governmentally imposed burdens in the name of liberty''
+``Republicans figured out how to build a politics of burdens that Democrats have been unable or unwilling to develop. Republicans have done so despite the fact that in other areas-such as the regulation of businesses, campaign donations, or firearms-they have also been successful in opposing governmentally imposed burdens in the name of liberty''
 
 highlights:  \url{https://highlights.sawyerh.com/volumes/vB9VLalTilxmp1ivWjpV}
 
@@ -8663,7 +8663,7 @@ Governments must:
 - provide software and data infrastructure
 - reset structures, break through silos, more pathways for promotion, diverse training schemes, cross-functional teams, technology to enable interoperability between teams ...
 
-``Francis Maude advocated a “tight-loose” model for government in the United Kingdom (UK): tight central control over key areas of public spending to drive down costs, combined with devolution of power and the opening up of partnerships to promote innovation''
+``Francis Maude advocated a ``tight-loose'' model for government in the United Kingdom (UK): tight central control over key areas of public spending to drive down costs, combined with devolution of power and the opening up of partnerships to promote innovation''
 
 Princples:
 1. purposeful government and policy, national missions for grand challenges (Mazzucato gets lots of mentions)
@@ -8684,7 +8684,7 @@ Gaap, mostly tier 1 and 2 - but should move on tier 3 as well - society wide pla
 
 ``Buying Into The Future report suggest[s] creating spend controls for in-house expenditure, to incentivise governments not to reject ready-made solutions in the private sector''
 
-``Restructuring can also be extremely costly, according to the Institute for Government, a UK think tank, with new departments costing up to £15 million (\$19 million) to establish.112 This cost can rise even higher when one takes into account productivity losses—mainly, but not only, if these changes are rushed—and settlements due to levelling up the salaries of staff from merging departments'' but there is some transformation needed - be strategic
+``Restructuring can also be extremely costly, according to the Institute for Government, a UK think tank, with new departments costing up to £15 million (\$19 million) to establish.112 This cost can rise even higher when one takes into account productivity losses-mainly, but not only, if these changes are rushed-and settlements due to levelling up the salaries of staff from merging departments'' but there is some transformation needed - be strategic
 
 Case study: Spotify's multidisciplinary teams ``Recreating government versions of Spotify's chapters and guilds - formal and informal knowledge-sharing networks - would therefore be a promising first step.''
 
@@ -8823,7 +8823,7 @@ Also lots of risk management:
 - avoid upsetting employees
 - avoid upsetting managers
 
-``If this were an algorithm, we'd call it “most cautious wins” and there is almost always someone who is cautious tending to should-do-nothing''
+``If this were an algorithm, we'd call it ``most cautious wins'' and there is almost always someone who is cautious tending to should-do-nothing''
 
 Discouragement of heroes - don't work too hard else others may feel they have to
 
@@ -9004,7 +9004,7 @@ Israel - Office of the Chief Scientist in the Ministry of Trade and Industry (OC
   url              = {https://www.sciencedirect.com/science/article/pii/S0048733316000020},
   comment          = {argue that the STI interaction mode alone has a stronger effect on technological innovation (i.e. product and process), whereas the DUI mode tends to have a stronger impact on non-technological innovation (i.e. commercial and organisational).
 
-the debate on STI and DUI modes originates in the so-called “innovation paradox” in which the inputs (e.g. R\&D expenditure) are not reflected in the level of innovation and economic output
+the debate on STI and DUI modes originates in the so-called ``innovation paradox'' in which the inputs (e.g. R\&D expenditure) are not reflected in the level of innovation and economic output
 
 STI innovation mode supports interactions with centres producing new knowledge - mainly research centres and universities, scientific brokers and foundations for the diffusion of scientific research - which generate the codified and explicit knowledge that can be used by the firm to produce innovations
 
@@ -9555,7 +9555,7 @@ improving service delivery is necessary but not sufficient for trust. Good perfo
   pages            = {e2207183120},
   url              = {https://www.pnas.org/doi/abs/10.1073/pnas.2207183120},
   volume           = {120},
-  abstract         = {Leveraging artificial neural networks (ANNs) trained on climate model output, we use the spatial pattern of historical temperature observations to predict the time until critical global warming thresholds are reached. Although no observations are used during the training, validation, or testing, the ANNs accurately predict the timing of historical global warming from maps of historical annual temperature. The central estimate for the 1.5\&nbsp;°C global warming threshold is between 2033 and 2035, including a ±1σ range of 2028 to 2039 in the Intermediate (SSP2-4.5) climate forcing scenario, consistent with previous assessments. However, our data-driven approach also suggests a substantial probability of exceeding the 2\&nbsp;°C threshold even in the Low (SSP1-2.6) climate forcing scenario. While there are limitations to our approach, our results suggest a higher likelihood of reaching 2\&nbsp;°C in the Low scenario than indicated in some previous assessments—though the possibility that 2\&nbsp;°C could be avoided is not ruled out. Explainable AI methods reveal that the ANNs focus on particular geographic regions to predict the time until the global threshold is reached. Our framework provides a unique, data-driven approach for quantifying the signal of climate change in historical observations and for constraining the uncertainty in climate model projections. Given the substantial existing evidence of accelerating risks to natural and human systems at 1.5\&nbsp;°C and 2\&nbsp;°C, our results provide further evidence for high-impact climate change over the next three decades.},
+  abstract         = {Leveraging artificial neural networks (ANNs) trained on climate model output, we use the spatial pattern of historical temperature observations to predict the time until critical global warming thresholds are reached. Although no observations are used during the training, validation, or testing, the ANNs accurately predict the timing of historical global warming from maps of historical annual temperature. The central estimate for the 1.5\&nbsp;°C global warming threshold is between 2033 and 2035, including a ±1σ range of 2028 to 2039 in the Intermediate (SSP2-4.5) climate forcing scenario, consistent with previous assessments. However, our data-driven approach also suggests a substantial probability of exceeding the 2\&nbsp;°C threshold even in the Low (SSP1-2.6) climate forcing scenario. While there are limitations to our approach, our results suggest a higher likelihood of reaching 2\&nbsp;°C in the Low scenario than indicated in some previous assessments-though the possibility that 2\&nbsp;°C could be avoided is not ruled out. Explainable AI methods reveal that the ANNs focus on particular geographic regions to predict the time until the global threshold is reached. Our framework provides a unique, data-driven approach for quantifying the signal of climate change in historical observations and for constraining the uncertainty in climate model projections. Given the substantial existing evidence of accelerating risks to natural and human systems at 1.5\&nbsp;°C and 2\&nbsp;°C, our results provide further evidence for high-impact climate change over the next three decades.},
   creationdate     = {2023-03-04T22:49:27},
   journal          = {Proceedings of the National Academy of Sciences},
   modificationdate = {2023-03-04T22:49:55},
@@ -9661,7 +9661,7 @@ See also \url{https://ourworldindata.org/future-emissions} for charts showing ho
   author           = {Jeff Tollefson},
   date             = {2021-01-15},
   journaltitle     = {Nature},
-  title            = {COVID curbed carbon emissions in 2020 — but not by much},
+  title            = {COVID curbed carbon emissions in 2020 - but not by much},
   doi              = {10.1038/d41586-021-00090-3},
   number           = {343},
   url              = {https://www.nature.com/articles/d41586-021-00090-3},
@@ -9918,8 +9918,8 @@ Examples:
 
 Characteristics shared by DPIs:
 * Diversity of impact, with a variety of use, users, and problems that can be applied 
-* Network effects, which create more value as more people and places connect—but can also  create natural monopolies    
-* Integrative, meaning that the value of DPI grows as new functions are built “on top” 
+* Network effects, which create more value as more people and places connect-but can also  create natural monopolies    
+* Integrative, meaning that the value of DPI grows as new functions are built ``on top'' 
 * Universal, with functions that are fairly similar across sectors and borders 
 * Human-facing, used by people  in their social, economic,  and physical context  
 * Evolving, with a need to be  continually improved (not just  maintained) as technology and society changes 
@@ -10078,7 +10078,7 @@ The corporations now processing the claims were poorly trained, overwhelmed, und
 
 Chapter 3 HIGH-TECH HOMELESSNESS IN THE CITY OF ANGELS
 
-Chapter 4 THE ALLEGHENY ALGORITHM about the Allegheny Family Screening Tool. Gives a more positive spin than Kitzmiller2014. Twenty-nine different programs—including adult probation, the bureau of drug and alcohol services, the housing authority, the county jail, the juvenile probation office, the Allegheny County police department, the state office of income maintenance, the office of mental health and substance abuse services, the office of unemployment compensation, and almost 20 local school districts—send regular data extracts. 
+Chapter 4 THE ALLEGHENY ALGORITHM about the Allegheny Family Screening Tool. Gives a more positive spin than Kitzmiller2014. Twenty-nine different programs-including adult probation, the bureau of drug and alcohol services, the housing authority, the county jail, the juvenile probation office, the Allegheny County police department, the state office of income maintenance, the office of mental health and substance abuse services, the office of unemployment compensation, and almost 20 local school districts-send regular data extracts. 
 
 Discusses the opacity of ``risk scores'' given to children by the algorithm.  Notes that staff in the call centre are more likely to adjust their view of the case according the algorithm's score than the other way round. Also, referral bias rather than screening bias because calls to hotlines are more likely to be about black and biracial children despite it being a country with majority white children. Vast majority of families involved with Children, Youth and Families service CYF are working class or poor. 
 
@@ -12408,7 +12408,7 @@ about Data.gov.uk:
 
 but often a lot of disappointment, e.g. postcode data not available
 
-``A recent review of literature on data portals suggests that literature is ``almost universally critical, albeit often also constructive'' and suggests an ``expectations gap'' between different aims and the “limitations, faults and unfulfilled promise of portals'' including shortcomings related to machine-readable data, transparency impacts and broader accessibility (Davies, Reference Davies2021)''
+``A recent review of literature on data portals suggests that literature is ``almost universally critical, albeit often also constructive'' and suggests an ``expectations gap'' between different aims and the ``limitations, faults and unfulfilled promise of portals'' including shortcomings related to machine-readable data, transparency impacts and broader accessibility (Davies, Reference Davies2021)''
 
 visual/video/text chronology of front page of data.gov.uk has National Information Infrastructure (CabinetOffice2013) for 21 or 24 months out of 137 (147 now, 16\%)
 
@@ -12671,7 +12671,7 @@ It is predicted that, by 2016, Great Britain's real GDP will have increased by b
 
 case studies  with nearly 100 individuals
 
-no single “killer app” was identified, but rather a whole series of incremental benefits across a wide range of sectors of the economy.  They cover a mix of efficiencies realised by existing users and new innovations},
+no single ``killer app'' was identified, but rather a whole series of incremental benefits across a wide range of sectors of the economy.  They cover a mix of efficiencies realised by existing users and new innovations},
   creationdate     = {2023-04-01T16:37:46},
   keywords         = {infrastructure, digital, mapping, open data, policy, economy},
   modificationdate = {2023-04-04T10:39:28},
@@ -12725,7 +12725,7 @@ no mention in this of NGD},
 @Online{COGCPSGA2020,
   author           = {{Cabinet Office} and {Geospatial Commission}},
   date             = {2020-05-08},
-  title            = {Public Sector Geospatial Agreement — {PSGA} {CAN}: A Contract Award Noticeby Cabinet Office, Acting through an Expert Committee of the Cabinet Office, Geospatial Commission},
+  title            = {Public Sector Geospatial Agreement - {PSGA} {CAN}: A Contract Award Noticeby Cabinet Office, Acting through an Expert Committee of the Cabinet Office, Geospatial Commission},
   url              = {https://ted.europa.eu/udl?uri=TED:NOTICE:215866-2020:TEXT:EN:HTML},
   comment          = {Short description:
 The contracting authority has entered into an agreement with Ordnance Survey Ltd (OS), Great Britain's national mapping agency, under which OS will continue to perform its public task including:
@@ -12893,7 +12893,7 @@ DNF provides a framework using location as the common denominator.  It offers th
 2. Inclusive reflecting principles of industry best practice
 
 DNF is an open initiative taking input from a variety of interested parties. It encompasses proven and robust international standards. Although developed in the United Kingdom and Ireland, the DNF concept is transferable to other countries.
-3. Structured using effective techniques for a “create once, use many times” model
+3. Structured using effective techniques for a ``create once, use many times'' model
 
 DNF features are referenced through unique identifiers enabling explicit and unambiguous linking and exchange of information. DNF's object-based approach means that data should be collected once, maintained at the most effective level of detail, and then reused in any way the user requires. It offers the ability to create a consistent and structured geographic data model to integrate information easily and reliably.
 4. Reliable delivering data integrity for underpinning critical business decisions
@@ -13333,11 +13333,11 @@ Developed from (North, 2005, p. 169): adaptive efficiency is redefined as an ong
 
 Definitely needs re-reading in relation to organisations and institutions and how people work together to create good outcomes (deliberation as a market?) 
 
-develops a new perspective linking the concept of “adaptive efficiency” with the allocative, discovery and creative functions of the market from an institutional perspective
+develops a new perspective linking the concept of ``adaptive efficiency'' with the allocative, discovery and creative functions of the market from an institutional perspective
 
 referenced in MazzucatoCMKA2020
 
-Understanding the functions of the market in the context of the dynamics of institutional change first requires a perspective that recognises the cumulative and persistent effects of history on the present, as well as the indeterminacy and unknowability of a future that “is in construction, a construction that is going on in all existing activities” (Prigogine, 1985, p. 117)
+Understanding the functions of the market in the context of the dynamics of institutional change first requires a perspective that recognises the cumulative and persistent effects of history on the present, as well as the indeterminacy and unknowability of a future that ``is in construction, a construction that is going on in all existing activities'' (Prigogine, 1985, p. 117)
 
 incorporates the concept of uncertainty introduced by Frank Knight and recognises the deficiency of the assumptions of the neoclassical model when applied to a complex and uncertain reality (Knight, 1921)
 
@@ -13571,7 +13571,7 @@ Basic principles:
 
 Takes the model from The Narrow Corridor: States, Societies and the Fate of Liberty by James Robinson (2019), which identifies the narrow corridor of ``shackled leviathan'' that can be found between the ``despotic leviathan'' (increasing with power of the state) and the ``absent leviathan'' (increasing with power of the private sector), and overlays a grid of four quadrants. There the despotic leviathan reigns is the surveillance state, where the leviathan is absent is the reight of the private sector silos. Where the power of state and private sector is weak is the failure to launch. Where both state and private sector are strong we have democratic governance. Then asks what does this last quadrant look like and how can digital capabilities help to serve it?
 
-``The key to high functioning states is a “Red Queen” effect (referencing Lewis Carroll's “Through the Looking Glass” where the faster the queen runs the faster it must keep running)''},
+``The key to high functioning states is a ``Red Queen'' effect (referencing Lewis Carroll's ``Through the Looking Glass'' where the faster the queen runs the faster it must keep running)''},
   creationdate     = {2023-04-19T06:03:52},
   keywords         = {digital, transformation, policy, infrastructure},
   modificationdate = {2023-04-19T06:22:06},
@@ -13941,7 +13941,7 @@ Use sustainability framework of WiekWR2011 which has 5 key competencies:
 - Strategic (Action-Oriented)
 - Interpersonal (Collaboration)
 
-More environmentally effective actions are taken by leaders in politics, economics and civil society but the overall responsibility to solve complex problems—such as the global climate crisis, loss of biodiversity, and pollution—is focused on individuals instead of on the big players - this is not sufficient
+More environmentally effective actions are taken by leaders in politics, economics and civil society but the overall responsibility to solve complex problems-such as the global climate crisis, loss of biodiversity, and pollution-is focused on individuals instead of on the big players - this is not sufficient
 
 ``The fact that 70\% of the emissions come from fossil fuel producers makes sustainable transformation predominantly a political task''
 
@@ -14008,7 +14008,7 @@ However estimates for the whole year are on either side of the 6.4\% that I thin
   url              = {https://arxiv.org/abs/2211.05100},
   comment          = {The BLOOM paper
 
-Interesting summary work showing how tools for automatic curation and filtering of data can have negative outcomes for marginalized populations: ``In one case, the use of a block list to remove “pornographic” text was shown to also suppress LGBTQ+ and African American English (AAE) text from a corpus (Dodge et al., 2021). In another, using Reddit outgoing links as an indicator of quality for a seed corpus (Radford et al., 2019) leads to trained models that implicitly prioritize US-centric views in their outputs (Johnson et al., 2022). In yet another project, a filtering approach that relied on a machine learning image-text alignment model was shown to exacerbate its biases in the created multimodal dataset (Birhane et al., 2021).''
+Interesting summary work showing how tools for automatic curation and filtering of data can have negative outcomes for marginalized populations: ``In one case, the use of a block list to remove ``pornographic'' text was shown to also suppress LGBTQ+ and African American English (AAE) text from a corpus (Dodge et al., 2021). In another, using Reddit outgoing links as an indicator of quality for a seed corpus (Radford et al., 2019) leads to trained models that implicitly prioritize US-centric views in their outputs (Johnson et al., 2022). In yet another project, a filtering approach that relied on a machine learning image-text alignment model was shown to exacerbate its biases in the created multimodal dataset (Birhane et al., 2021).''
 
 They therefore ``prioritize human involvement, local expertise, and language expertise in our data curation and documentation process''
 
@@ -14390,7 +14390,7 @@ The development of artificial intelligence (AI) is generating exponential demand
   urldate          = {2023-06-06},
   comment          = {discussed was a new design, one that can work with constant change providing communities with the wherewithal to flow with and navigate the tides
 
- “We are slaves to the algorithm”
+ ``We are slaves to the algorithm''
 a sense of belonging, relationships with family and friends `everything starts here'; a connection to the nature that everywhere surrounds us.
 
 All the really important things require time; `disposable time'.
@@ -14882,10 +14882,10 @@ Outlines proposed explanations of escalation of commitment: - over-generalisatio
 
 Some useful points considering business decision making in the future
 
-``the “forecasting business” is - at best - an imperfect endeavor. This task may, however, never have been as daunting as today, in this age of multiple disruptions: social, economic, spiritual, and technological''
+``the ``forecasting business'' is - at best - an imperfect endeavor. This task may, however, never have been as daunting as today, in this age of multiple disruptions: social, economic, spiritual, and technological''
 
 `an examination of the field of business ethics seems to point to the fact that at its different stages in its existence it has been coopted in the service of aims other than simply to promote ethical behavior ...
-- ... help establish and secure the status of business as a “real” profession [in early days] ...
+- ... help establish and secure the status of business as a ``real'' profession [in early days] ...
 - ...  a means to impede the spread of communism by showing that market economies work best [in Cold War] ...
 - ... to (re)establish the legitimacy of business and stem the tide of waning public trust in business [recently, e.g. CSR] ...
 - the business citizen exhibits good citizenship simply by creating wealth [now, still CSR]''
@@ -14894,7 +14894,7 @@ Some useful points considering business decision making in the future
 
 Summary of Millennials in relation to decision-making as they are likely to be future business leaders. One of many interesting characteristics of Millennials is ``hyper-mobility'' - they expect to change jobs a great deal. [Iz: This is an aspect of increasing business volatility and a reason for strong knowledge management]
 
-``the argument “ethics for ethics' sake” may - actually - resonate particularly well with members of the Millennial generation destined to be those making business decisions in coming decades'' 
+``the argument ``ethics for ethics' sake'' may - actually - resonate particularly well with members of the Millennial generation destined to be those making business decisions in coming decades'' 
 
 ``we are likely facing a situation in which the fluidity of change in the business world will severely limit the ability of law and perhaps even societal mechanisms dictating norms to keep pace with that change and the associated business dilemmas that may emerge''},
   creationdate     = {2023-06-20T13:24:08},
@@ -14979,7 +14979,7 @@ Focus is on reporting of sea-level rise, quite a bit of detail of West Antarctic
   author           = {Krista Halttunen and Raphael Slade and Iain Staffell},
   date             = {2022},
   journaltitle     = {Energy Research \& Social Science},
-  title            = {“We don't want to be the bad guys”: Oil industry's sensemaking of the sustainability transition paradox},
+  title            = {``We don't want to be the bad guys'': Oil industry's sensemaking of the sustainability transition paradox},
   doi              = {https://doi.org/10.1016/j.erss.2022.102800},
   issn             = {2214-6296},
   pages            = {102800},
@@ -15429,7 +15429,7 @@ Regular crises are now likely to be a continuing feature, rather than a transito
 
 When shocks occur, they are more likely than before to have cascading and unexpected consequences
 
-Governments also face constraints on their ability to address future shocks, due to the accrued effects (“scarring”) from past crises
+Governments also face constraints on their ability to address future shocks, due to the accrued effects (``scarring'') from past crises
 
 Risks to democratic resilience are real: globally, the extent and quality of democracy has fallen over the past decade or more
 
@@ -17688,16 +17688,16 @@ Laggards should be able to leap-frog because they are not locked-in to older tec
   comment          = {''The name of our paper is an homage to Project Whitecoat: Project Grey Hoodie is referencing the buying out of technical academics''
 The Whitecoat Project: ``funding was reserved for researchers who would be used to testify at legislative hearings in favor of Big Tobacco. In fact, there was a concentrated covert effort on behalf of Philip Morris International to identify European scientists with no previous connections to tobacco companies who could be potentially persuaded to testify on behalf of Big Tobacco against proposed regulation on second hand smoking ... resulted in infiltrations in governing officials, heads of academia, and editorial boards''
 ''Microsoft has claimed to be developing an ethical checklist [10], a claim that has recently been called into question [59]''
-''Big Tech has funded various similar institutions. Founded in 2016 by Google, Microsoft, Facebook, IBM, and Amazon among others, the “Partnership on AI to Benefit People and Society” was “established to study and formulate best practices on AI technologies, [... and study] AI and its influences on people and society” [49]''  “ACLU nor MIT nor any other nonprofit has any power in this partnership”
+''Big Tech has funded various similar institutions. Founded in 2016 by Google, Microsoft, Facebook, IBM, and Amazon among others, the ``Partnership on AI to Benefit People and Society'' was ``established to study and formulate best practices on AI technologies, [... and study] AI and its influences on people and society'' [49]''  ``ACLU nor MIT nor any other nonprofit has any power in this partnership''
 ''NeurIPS has had at least two Big Tech sponsors at the highest tier of funding since 2015''
-''workshops relating to ethics or fairness, all but one have at least one organizer who is affiliated or was recently affiliated with Big Tech. For example, there was a workshop about “Responsible and Reproducible AI” sponsored solely by Facebook''
+''workshops relating to ethics or fairness, all but one have at least one organizer who is affiliated or was recently affiliated with Big Tech. For example, there was a workshop about ``Responsible and Reproducible AI'' sponsored solely by Facebook''
 ''research in other fields clearly demonstrating that industry funding negatively impacts work and subconsciously biases researchers [29, 39, 45, 48]''
 ''distracting scientists and the public by sowing seeds of confusion and discord in the public and scientific community''
 ''97\% (32/33) of faculty with known funding sources (65\% total) have received financial compensation by Big Tech''
-'' As a result, it makes sense that much of the fairness work that exists holds the entrenched Big Tech view that “social problems can be addressed through innovative technical solutions” [42]''
+'' As a result, it makes sense that much of the fairness work that exists holds the entrenched Big Tech view that ``social problems can be addressed through innovative technical solutions'' [42]''
 Big Tobacco: ``skeptics were solicited ... amplified into the public discourse [11, 12, 52]. The result of such amplification resulted in new skeptics and the emboldening of existing ones''
 ''there was a concentrated covert effort on behalf of Philip Morris International to identify European scientists with no previous connections to tobacco companies who could be potentially persuaded to testify on behalf of Big Tobacco against proposed regulation on second hand smoking [11]. This was part of the larger Whitecoat Project''
-'' Tim Kendall's congressional testimony states that in the pursuit of profit, Facebook “took a page from Big Tobacco's playbook” [35]''
+'' Tim Kendall's congressional testimony states that in the pursuit of profit, Facebook ``took a page from Big Tobacco's playbook'' [35]''
 
 ''influence can occur without an explicit intent to manipulate, but simply through repeated interactions where one party takes substantial sums of money or spends a large amount of time in an environment with different goals/views''
 
@@ -21723,7 +21723,7 @@ Listen to it here \url{https://soundcloud.com/emily-m-bender/on-nyt-magazine-on-
   url              = {https://www.technologyreview.com/2020/02/17/844721/ai-openai-moonshot-elon-musk-sam-altman-greg-brockman-messy-secretive-reality/},
   urldate          = {2023-12-09},
   comment          = {On commercialisation:
-OpenAI needed to change approach from fully non-profit, setting up a ``capped profit'' arm—a for-profit with a 100-fold limit on investors' returns, albeit overseen by a board that's part of a nonprofit entity. Also received \$1 billion injection from Microsoft
+OpenAI needed to change approach from fully non-profit, setting up a ``capped profit'' arm-a for-profit with a 100-fold limit on investors' returns, albeit overseen by a board that's part of a nonprofit entity. Also received \$1 billion injection from Microsoft
 
 to keep up with big players in AI ``The computational resources that others in the field were using to achieve breakthrough results were doubling every 3.4 months''
 
@@ -22392,11 +22392,11 @@ Kinda dismisses what is raised at the pre-summit events with
 @Online{CantwellCorn2023,
   author           = {Adam Cantwell-Corn},
   date             = {2023-10-30},
-  title            = {AI Summit is dominated by Big Tech and a “missed opportunity”, civil society organisations tell Prime Minister},
+  title            = {AI Summit is dominated by Big Tech and a ``missed opportunity'', civil society organisations tell Prime Minister},
   url              = {https://connectedbydata.org/news/2023/10/30/ai-open-letter-press-release},
   urldate          = {2023-12-10},
   comment          = {- More than 100 UK and international organisations, experts and campaigners sign open letter to Rishi Sunak
-- Groups warn that the “communities and workers most affected by AI have been marginalised by the Summit.”
+- Groups warn that the ``communities and workers most affected by AI have been marginalised by the Summit.''
 - ``Closed door event'' is dominated by Big Tech and overly focused on speculative risks instead of AI threats ``in the here and now''- PM told
 - Signatories to letter include leading human rights organisations, trade union bodies, tech orgs, leading academics and experts on AI
 
@@ -22433,7 +22433,7 @@ Identifies these issues:
   title            = {Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence},
   url              = {https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/},
   urldate          = {2023-12-10},
-  comment          = {From The Batch: The executive order interprets existing law — specifically the Cold War-era Defense Production Act, a Cold War-era law that gives the president powers to promote national defense and respond to emergencies — and thus can be implemented without further legislation. It focuses on foundation models, or general-purpose models that can be fine-tuned for specific tasks:
+  comment          = {From The Batch: The executive order interprets existing law - specifically the Cold War-era Defense Production Act, a Cold War-era law that gives the president powers to promote national defense and respond to emergencies - and thus can be implemented without further legislation. It focuses on foundation models, or general-purpose models that can be fine-tuned for specific tasks:
 * Safety: Developers must notify the government when they train a model whose processing budget exceeds 1026 integer or floating-point operations, which corresponds roughly to 1 trillion parameters, with a lower limit for training on biological sequences. (These are preliminary values to be updated regularly.) In addition, developers must watermark generated outputs and share results of safety tests conducted by so-called red teams.
 * Privacy: The federal government will support tools to protect users' privacy and evaluate AI developers' collection of personal information. The order calls on Congress to pass comprehensive data-privacy legislation, reflecting the president's limited power in this area.
 * Civil rights: Federal administrators of benefits, contractors, and landlords are barred from using algorithms to discriminate against members of protected groups. The Department of Justice and civil rights offices of various government agencies will set best practices for the use of AI in criminal justice and civil rights investigations.
